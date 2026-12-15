@@ -11,8 +11,8 @@ pip install pytest
 ```
 
 ```bash
-git clone https://github.com/maryamnotfound/appointment-reminder-service.git
-cd appointment-reminder-service
+https://github.com/maryamnotfound/APPOINTMENT_REMINDER_III
+cd APPOINTMENT_REMINDER_III
 ```
 
 ## Usage
