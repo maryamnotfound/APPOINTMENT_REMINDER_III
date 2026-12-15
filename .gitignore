@@ -1,0 +1,4 @@
+__pycache__/
+*.tmp
+reminders.log
+.pytest_cache/

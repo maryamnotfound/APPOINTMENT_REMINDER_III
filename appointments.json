@@ -1,0 +1,65 @@
+{
+  "next_id": 15,
+  "appointments": [
+    {
+      "id": 1,
+      "name": "Daniyal Shah",
+      "date": "2027-01-04",
+      "time": "09:00",
+      "email": "daniyal.shah@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Sara Malik",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "email": "sara.malik@example.com"
+    },
+    {
+      "id": 4,
+      "name": "Omar Sheikh",
+      "date": "2026-12-14",
+      "time": "10:30",
+      "email": "omar.sheikh@example.com",
+      "reminder_sent": true
+    },
+    {
+      "id": 5,
+      "name": "Bilal Ahmed",
+      "date": "2026-12-14",
+      "time": "10:00",
+      "email": "bilal.ahmed@example.com",
+      "reminder_sent": true
+    },
+    {
+      "id": 6,
+      "name": "Zainab Raza",
+      "date": "2027-01-08",
+      "time": "10:00",
+      "email": "zainab.raza@example.com"
+    },
+    {
+      "id": 7,
+      "name": "Usman Tariq",
+      "date": "2027-01-04",
+      "time": "14:30",
+      "email": "usman.tariq@example.com"
+    },
+    {
+      "id": 8,
+      "name": "Hira Siddiqui",
+      "date": "2026-12-14",
+      "time": "10:00",
+      "email": "hira.siddiqui@example.com",
+      "reminder_sent": true
+    },
+    {
+      "id": 12,
+      "name": "Retry Test",
+      "date": "2026-12-14",
+      "time": "12:00",
+      "email": "test@example.com",
+      "reminder_sent": true
+    }
+  ]
+}
