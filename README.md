@@ -86,7 +86,7 @@ python generate_samples.py --force
 | `app.py` | The command-line tool |
 | `reminders.py` | Reminder rules, simulated sending, retries and logging |
 | `report.py` | The admin report (`python app.py report`) |
-| `tests/test_app.py` | Automated pytest tests |
+| `test_app.py` | Automated pytest tests |
 | `config.json` | Reminder settings |
 | `generate_samples.py` | Creates sample appointments |
 | `appointments.json` | Stored appointments |
