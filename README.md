@@ -102,30 +102,30 @@ The tests cover adding, removing, the reminder rule, retry logic and the report.
 
 ## Test checklist
 
-- [ ] `list` shows a table of appointments, earliest first
-- [ ] `add` with valid details prints a confirmation and the entry appears in `list`
-- [ ] `remove <id>` prints a confirmation and the entry disappears from `list`
-- [ ] `remove 999` shows an error
-- [ ] `add` with the date `2026-02-30` is rejected
-- [ ] `add` with the time `25:00` is rejected
-- [ ] `add` with the email `abc` is rejected
-- [ ] A new appointment never reuses a removed ID
+- [x] `list` shows a table of appointments, earliest first
+- [x] `add` with valid details prints a confirmation and the entry appears in `list`
+- [x] `remove <id>` prints a confirmation and the entry disappears from `list`
+- [x] `remove 999` shows an error
+- [x] `add` with the date `2026-02-30` is rejected
+- [x] `add` with the time `25:00` is rejected
+- [x] `add` with the email `abc` is rejected
+- [x] A new appointment never reuses a removed ID
 
 ### Reminders and retries
 
-- [ ] An appointment within 24 hours gets a reminder
-- [ ] An appointment more than 24 hours away does not
-- [ ] A past appointment does not
-- [ ] Running `remind` again does not resend a sent reminder
-- [ ] A failed attempt is retried, with no more than 3 attempts
-- [ ] Every attempt appears in `reminders.log`
-- [ ] Changing `hours_before` changes which appointments are due
+- [x] An appointment within 24 hours gets a reminder
+- [x] An appointment more than 24 hours away does not
+- [x] A past appointment does not
+- [x] Running `remind` again does not resend a sent reminder
+- [x] A failed attempt is retried, with no more than 3 attempts
+- [x] Every attempt appears in `reminders.log`
+- [x] Changing `hours_before` changes which appointments are due
 
 ### Report
 
-- [ ] `report` prints the columns ID, Name, Date, Reminder Due, Last Status
-- [ ] Past appointments are not listed
-- [ ] A due appointment shows `Yes`; after `remind` it shows `Sent` and its log status
+- [x] `report` prints the columns ID, Name, Date, Reminder Due, Last Status
+- [x] Past appointments are not listed
+- [x] A due appointment shows `Yes`; after `remind` it shows `Sent` and its log status
 
 ## Demo
 
