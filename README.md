@@ -129,7 +129,7 @@ The tests cover adding, removing, the reminder rule, retry logic and the report.
 
 ## Demo
 
-Demo video: _add your link here_
+Demo video: https://drive.google.com/file/d/1LHDqxm5WsJF2n-6oXcXSreo68J5hXHRg/view?usp=sharing
 
 ## Design notes
 
